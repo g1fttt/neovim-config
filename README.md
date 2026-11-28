@@ -6,15 +6,23 @@ idea of programming <strong>your own editor config</strong> with the only featur
 you ever needed.
 
 > [!NOTE]
-> Nerd font required
-> Rust compiler required
+> Nerd font is required for icons
+> Rust compiler is required for blink.lib
+
+## Supported systems
+- ✅ Windows
+- ✅ MacOS
+- ⚠️ It might (and probably will) work on Linux, but I haven't tested it yet
 
 ## Main Features
-- LSP Completion: [blink.cmp](https://github.com/saghen/blink.cmp)
+- Auto completion: [blink.cmp](https://github.com/saghen/blink.cmp)
+- Buffer-like file tree: [fyler.nvim](https://github.com/FylerOrg/fyler.nvim)
 - Flexible formatting: [conform.nvim](https://github.com/stevearc/conform.nvim)
-- LazyGit integration: [snacks.nvim](https://github.com/folke/snacks.nvim)
+- LazyGit integration & UI: [snacks.nvim](https://github.com/folke/snacks.nvim)
+- Markdown rendering: [render-markdown.nvim](https://github.com/MeanderingProgrammer/render-markdown.nvim)
 - Soft & low-contrast colorscheme: [zenbones.nvim](https://github.com/zenbones-theme/zenbones.nvim)
 
 ## Screenshots
 ![Dashboard](/assets/dashboard.png)
 ![Editing and completion](/assets/editing-and-completion.png)
+![File tree](/assets/file-tree.png)

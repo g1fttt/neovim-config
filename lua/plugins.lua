@@ -161,7 +161,6 @@ i$$$$$┐.  $$$$$. 4$$$$$$$Ss┐,.     .,s$$$$$$$$$Ss.   .,s$$$:   $$Ss.    $$$$
       },
       styles = {
         input = {
-          backdrop = true,
           relative = "cursor",
           row = -3,
           col = 0,
