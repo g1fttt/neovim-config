@@ -51,6 +51,7 @@ return {
   {
     "nvim-treesitter/nvim-treesitter",
     branch = "main",
+    commit = "a7250f6",
     init = function()
       local ensure_installed = {
         "rust", "c",
