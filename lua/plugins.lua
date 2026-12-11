@@ -25,7 +25,7 @@ return {
   },
   {
     "shellRaining/hlchunk.nvim",
-    event = { "BufReadPre", "BufNewFile" },
+    event = "BufEnter",
     config = function()
       local utils = require("utils")
       local opts = {
