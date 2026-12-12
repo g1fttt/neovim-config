@@ -96,6 +96,32 @@ M.spec = {
   },
 
   {
+    icon = {
+      icon = "󰆿",
+      color = "purple",
+    },
+    {
+      "<leader>q",
+      function() require("multicursor").next_word() end,
+      mode = "n",
+      desc = "Multicursor on a word",
+    },
+    {
+      mode = "v",
+      {
+        "<leader>q",
+        function() require("multicursor").next_selection() end,
+        desc = "Multicursor on a selection",
+      },
+      {
+        "<leader>Q",
+        function() require("multicursor").all_selection() end,
+        desc = "Multicursor on every match of the selection"
+      }
+    }
+  },
+
+  {
     icon = "",
     { "<leader>/", ":normal gcc<CR>", desc = "Comment line" },
     {
