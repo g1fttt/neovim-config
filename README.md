@@ -7,6 +7,7 @@ you ever needed.
 
 > [!NOTE]
 > Nerd font is required for icons
+>
 > Rust compiler is required for blink.lib
 
 ## Supported systems
