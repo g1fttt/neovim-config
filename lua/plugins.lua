@@ -25,7 +25,7 @@ return {
   },
   {
     "shellRaining/hlchunk.nvim",
-    event = "BufEnter",
+    event = "VeryLazy",
     config = function()
       local utils = require("utils")
       local opts = {
@@ -79,6 +79,19 @@ return {
     "barrett-ruth/live-server.nvim",
     build = "npm install -g live-server",
     cmd = { "LiveServerToggle" },
+  },
+  {
+    "g1fttt/snapshot.nvim",
+    branch = "save-to-disk-option",
+    cmd = "Snapshot",
+    opts = {
+      font = "Iosvmata",
+      line_height = 28,
+      indent_guides = true,
+      outer_background = "#00000000",
+      clipboard = true,
+      save_to_disk = false,
+    },
   },
   {
     "saghen/blink.cmp",
